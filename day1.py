@@ -2015,3 +2015,9 @@ counts = Counter(map(int, numbers.split()))
 # most common returns a list with the containing items. the 3 is for how many items you want from the list 
 for number, count in counts.most_common(3):
     print(f"{number}: {count}")
+
+# sorted sorts the list and lambda tells it to sort by the count
+least_used = sorted(counts.items(), key=lambda item: item[1])[:3]
+    
+for number, count in least_used:
+    print(f"{number}: {count}")
